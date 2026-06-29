@@ -1,5 +1,5 @@
 package model.product;
-
+//test
 import java.util.UUID;
 
 public class FixPriceProduct extends Product {
